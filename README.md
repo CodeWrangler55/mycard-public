@@ -119,4 +119,4 @@ This public repository intentionally excludes:
 
 ## License
 
-No license has been added yet. Add one before publishing if you want others to reuse the code.
+MIT. See [LICENSE](C:/Users/User1/Documents/GitHub/mycard-public/LICENSE).
